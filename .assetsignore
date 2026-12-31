@@ -1,0 +1,9 @@
+.git/
+.github/
+wrangler.jsonc
+README.md
+CHANGELOG.md
+WEB-001.md
+LICENSE
+.gitignore
+.assetsignore
