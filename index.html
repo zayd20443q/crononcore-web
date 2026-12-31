@@ -8,6 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="/favicon.png">
 </head>
 <body>
     <header class="navbar">
@@ -150,21 +151,20 @@
                     <p class="privacy-note">Tu privacidad es importante. No recopilamos datos personales innecesarios.</p>
                 </div>
                 <div class="contact-form">
-                    <form id="suggestion-form" aria-describedby="form-status">
-                        <p id="form-status" role="status">Formulario no disponible en esta versión provisional. No se envían ni guardan mensajes.</p>
+                    <form id="suggestion-form">
                         <div class="form-group">
                             <label for="nombre">Nombre</label>
-                            <input type="text" id="nombre" name="nombre" disabled>
+                            <input type="text" id="nombre" name="nombre" required>
                         </div>
                         <div class="form-group">
                             <label for="email">Email</label>
-                            <input type="email" id="email" name="email" disabled>
+                            <input type="email" id="email" name="email" required>
                         </div>
                         <div class="form-group">
                             <label for="mensaje">Mensaje</label>
-                            <textarea id="mensaje" name="mensaje" rows="5" disabled></textarea>
+                            <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
                         </div>
-                        <button type="button" class="btn-submit" disabled>Envío no disponible</button>
+                        <button type="submit" class="btn-submit">Enviar sugerencia</button>
                     </form>
                 </div>
             </div>
