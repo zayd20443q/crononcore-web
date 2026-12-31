@@ -1,0 +1,10 @@
+{
+  "name": "crononcore-web",
+  "compatibility_date": "2026-12-17",
+  "assets": {
+    "directory": "."
+  },
+  "observability": {
+    "enabled": true
+  }
+}
