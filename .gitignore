@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+*.swp
+*.swo
+*.8bi
+
+# Distribution files
+/dist/
+/out/
+/dist-*
+
+# Environment variables
+.env
+*.env.local
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Production build
+/.vite
+/vite.config.ts
+
+# Logs
+logs/
+*.log
+
+# Cache
+/.cache/
+
+# Vite temp files
+/test-uvx.ps1
+/test-server.py
+/test-mcp.py
